@@ -16,7 +16,7 @@ h2 { font-size: 21px; line-height: 1.25; margin-bottom: 8px; text-wrap: balance;
 .card p + p, .card p + ul, .card p + ol, .card ul + p, .card ol + p { margin-top: 12px; }
 ul, ol { padding-left: 22px; } li + li { margin-top: 6px; }
 /* The recording has the app's own background, so its edges fade into the page. */
-.sphere { display: block; width: min(100%, 480px); height: auto; margin: 8px auto -28px; -webkit-mask: linear-gradient(90deg, #0000, #000 8% 92%, #0000), linear-gradient(#0000, #000 8% 92%, #0000); -webkit-mask-composite: source-in; mask-composite: intersect; }
+.sphere { display: block; width: min(70%, 280px); height: auto; margin: 0 auto -16px; -webkit-mask: linear-gradient(90deg, #0000, #000 8% 92%, #0000), linear-gradient(#0000, #000 8% 92%, #0000); -webkit-mask-composite: source-in; mask-composite: intersect; }
 .links { background: var(--card); border-radius: 22px; overflow: hidden; }
 .links a { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 22px; color: var(--ink); text-decoration: none; }
 .links a + a { border-top: 1px solid var(--line); }

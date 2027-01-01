@@ -26,7 +26,7 @@ def page(name, title, intro, body, dated=False, contact=True, hero=""):
   <title>{title} | CompressC</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="app-icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?2">
 </head>
 <body>
   <div class="shell">
