@@ -4,15 +4,15 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 DATE = "January 1, 2027"
-SUPPORT = "https://github.com/DoHiep990507/compressc-legal/issues"
+EMAIL = "hiepzxc16@gmail.com"
 NAV = [("faq", "FAQ"), ("privacy", "Privacy Policy"), ("terms", "Terms of Use"), ("licenses", "Licenses")]
 
 
-def page(name, title, intro, body, dated=False, contact=True):
+def page(name, title, intro, body, dated=False, contact=True, hero=""):
     help_card = f'''
     <section class="card contact"><h2>Still need help?</h2>
-      <p>Write to us on GitHub and tell us your iPhone model and iOS version. Posts there are public, so leave out personal details and photos.</p>
-      <a class="button" href="{SUPPORT}">Contact support</a></section>''' if contact else ""
+      <p>Send us an email at {EMAIL} and tell us your iPhone model and iOS version.</p>
+      <a class="button" href="mailto:{EMAIL}?subject=CompressC%20support">Contact support</a></section>''' if contact else ""
     date = f'<p class="date">Effective date: {DATE}</p>' if dated else ""
     links = "".join(f'<a href="{n}.html">{t}</a>' for n, t in NAV)
     (HERE / f"{name}.html").write_text(f'''<!DOCTYPE html>
@@ -32,7 +32,7 @@ def page(name, title, intro, body, dated=False, contact=True):
   <div class="shell">
     <header><a class="brand" href="index.html"><img src="app-icon.png" width="44" height="44" alt="">CompressC</a></header>
     <main>
-    <h1>{title}</h1>
+    {hero}<h1>{title}</h1>
     {date}<p class="intro">{intro}</p>
 {body}{help_card}
     </main>
@@ -55,7 +55,9 @@ def faq(groups):
 page("index", "Help and privacy", "Answers about CompressC, and how it treats your photos and videos.", '    <nav class="links" aria-label="Pages">' + "".join(
     f'<a href="{n}.html"><span><b>{t}</b><small>{d}</small></span></a>' for (n, t), d in zip(NAV, [
         "Compressing, similar photos and where files go", "What the app does with your photos",
-        "The rules for using the app", "Open-source software inside the app"])) + "</nav>")
+        "The rules for using the app", "Open-source software inside the app"])) + "</nav>", hero='''<video class="sphere" autoplay muted loop playsinline poster="sphere.jpg" width="720" height="806" aria-label="A turning sphere made of photos"><source src="sphere.mp4" type="video/mp4"></video>
+    <script>if (matchMedia("(prefers-reduced-motion: reduce)").matches) { const v = document.querySelector(".sphere"); v.autoplay = false; v.pause(); }</script>
+    ''')
 
 page("faq", "Frequently asked questions", "How compressing and cleaning work, and where your files go.", faq([
     ("Compressing", [
@@ -86,7 +88,8 @@ page("privacy", "Privacy Policy", "CompressC works on your iPhone. We never rece
     ("Photos and videos", "<p>With your permission, CompressC reads your photo library to find similar photos, screenshots and files that can be smaller. It saves compressed copies to your library, with the date, location and albums of the original. It deletes items only after you confirm in iOS.</p>"),
     ("iCloud", "<p>If you use iCloud Photos, iOS may download an original so CompressC can compress it, and may sync the compressed copy to your iCloud library. Apple provides that service under <a href=\"https://www.apple.com/legal/privacy/\">Apple’s Privacy Policy</a>.</p>"),
     ("What the app stores", "<p>CompressC stores your settings, a list of the files it has already handled, and scan results such as file sizes and numbers that describe how a photo looks. They make the next scan faster. This data is not sent to us. Deleting the app removes it. Compressed copies stay in your photo library.</p>"),
-    ("Support and this website", "<p>This website and our support page are hosted by GitHub, which may process technical data such as your IP address. What you post on the support page is public. See <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub’s Privacy Statement</a>.</p>"),
+    ("Contacting support", "<p>If you email us, we receive your address and what you write. We use them only to answer you and fix the problem.</p>"),
+    ("This website", "<p>This website is hosted by GitHub, which may process technical data such as your IP address. See <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub’s Privacy Statement</a>.</p>"),
     ("Children", "<p>CompressC does not knowingly collect personal information from anyone, including children.</p>"),
     ("Your choices", "<p>You can change or remove photo access at any time in iPhone Settings, under Privacy &amp; Security, Photos. Without access, CompressC can’t scan or compress your library.</p>"),
     ("Changes", "<p>If this policy changes, we will update this page and its effective date.</p>"),

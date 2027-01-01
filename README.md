@@ -10,6 +10,8 @@ FAQ, Privacy Policy, Terms of Use and open-source licenses for the CompressC iOS
 
 ## Editing
 
+`sphere.mp4` and `sphere.jpg` are a recording of the app's first screen, with its Unsplash sample photos.
+
 The text is in `build.py`. Edit it, run `python3 build.py` and commit.
 
 - Every statement must match what the app does. Adding purchases, ads or analytics means updating Privacy and Terms in the same release.
