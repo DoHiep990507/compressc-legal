@@ -3,7 +3,7 @@ from html import escape
 from pathlib import Path
 
 HERE = Path(__file__).parent
-DATE = "January 1, 2027"
+DATE = "January 2, 2027"
 EMAIL = "hiepzxc16@gmail.com"
 NAV = [("faq", "FAQ"), ("privacy", "Privacy Policy"), ("terms", "Terms of Use"), ("licenses", "Licenses")]
 
@@ -76,6 +76,12 @@ page("faq", "Frequently asked questions", "How compressing and cleaning work, an
         ("How does it pick the best of similar photos?", "<p>It keeps the photo with the highest resolution. If several match, it keeps the largest file. You can open a group and change the choice.</p>"),
         ("Why are my favorites not suggested?", "<p>Cleaner Duo leaves favorites out at first. To include them, turn off “Never suggest favorites” in Settings.</p>"),
     ]),
+    ("Cleaner Duo Pro", [
+        ("What can I use without a subscription?", "<p>You can scan your library and see how much space it could free. Reviewing, deleting and compressing need Cleaner Duo Pro, which starts with a free trial if you have not used it yet.</p>"),
+        ("How do I cancel?", "<p>Open Settings on your iPhone, tap your name, then Subscriptions, and choose Cleaner Duo. Cancel at least 24 hours before the trial or the current period ends, so you are not charged for the next one. Deleting the app does not cancel the subscription.</p>"),
+        ("I subscribed, but the app is still locked. What can I do?", "<p>Open any locked feature and tap Restore purchases at the bottom. Use the same Apple Account you subscribed with.</p>"),
+        ("How do I get a refund?", "<p>Apple handles payments and refunds. Ask for one at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>"),
+    ]),
     ("Access and iCloud", [
         ("Some photos are missing. What can I do?", "<p>Cleaner Duo only sees the photos you allow. In Cleaner Duo, open Settings and tap Photo access to allow more.</p>"),
         ("Does it work with iCloud Photos?", "<p>Yes. If an original is only in iCloud, iOS downloads it before Cleaner Duo compresses it, so you need a connection.</p>"),
@@ -88,6 +94,7 @@ page("privacy", "Privacy Policy", "Cleaner Duo works on your iPhone. We never re
     ("Photos and videos", "<p>With your permission, Cleaner Duo reads your photo library to find similar photos, screenshots and files that can be smaller. It saves compressed copies to your library, with the date, location and albums of the original. It deletes items only after you confirm in iOS.</p>"),
     ("iCloud", "<p>If you use iCloud Photos, iOS may download an original so Cleaner Duo can compress it, and may sync the compressed copy to your iCloud library. Apple provides that service under <a href=\"https://www.apple.com/legal/privacy/\">Apple’s Privacy Policy</a>.</p>"),
     ("What the app stores", "<p>Cleaner Duo stores your settings, a list of the files it has already handled, and scan results such as file sizes and numbers that describe how a photo looks. They make the next scan faster. This data is not sent to us. Deleting the app removes it. Compressed copies stay in your photo library.</p>"),
+    ("Purchases", "<p>Cleaner Duo Pro is sold through the App Store. Apple processes the payment. We never receive your name, card number or Apple Account details.</p><p>The app asks Apple on your iPhone whether you have an active subscription or can still get the free trial, and uses the answer only to unlock features. It does not send this to us. Apple gives us sales and subscription reports that do not identify you. Apple handles your purchase data under <a href=\"https://www.apple.com/legal/privacy/\">Apple’s Privacy Policy</a>.</p>"),
     ("Contacting support", "<p>If you email us, we receive your address and what you write. We use them only to answer you and fix the problem.</p>"),
     ("This website", "<p>This website is hosted by GitHub, which may process technical data such as your IP address. See <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub’s Privacy Statement</a>.</p>"),
     ("Children", "<p>Cleaner Duo does not knowingly collect personal information from anyone, including children.</p>"),
@@ -97,6 +104,10 @@ page("privacy", "Privacy Policy", "Cleaner Duo works on your iPhone. We never re
 
 page("terms", "Terms of Use", "By downloading or using Cleaner Duo, you agree to these terms.", cards([
     ("Using Cleaner Duo", "<p>Cleaner Duo helps you find similar photos and screenshots, and make photos and videos smaller. These terms apply together with Apple’s <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Licensed Application End User License Agreement</a>.</p>"),
+    ("Cleaner Duo Pro", "<p>Cleaner Duo Pro is an auto-renewing subscription, offered weekly or yearly. It unlocks reviewing similar photos and screenshots, deleting them, and compressing photos and videos. Without it, you can only scan your library and see the result.</p><p>The app shows the price in your currency before you subscribe.</p>"),
+    ("Billing and renewal", "<ul><li>Payment is charged to your Apple Account when you confirm the purchase, or when the free trial ends.</li><li>The subscription renews automatically at the same price and for the same period, unless you cancel at least 24 hours before the current period ends.</li><li>Your account is charged for the renewal within 24 hours before the current period ends.</li><li>If the price goes up, Apple tells you in advance and asks for your consent where that is required.</li></ul>"),
+    ("Free trial", "<p>New subscribers can get a free trial. The app shows its length before you start. If you do not cancel at least 24 hours before it ends, it becomes a paid subscription. Apple allows one free trial per Apple Account for Cleaner Duo Pro.</p>"),
+    ("Canceling and refunds", "<p>To cancel, open Settings on your iPhone, tap your name, then Subscriptions. After you cancel, Cleaner Duo Pro works until the end of the period you paid for. Deleting the app does not cancel the subscription.</p><p>Apple handles refunds. Ask for one at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. These terms do not limit any legal right you have to withdraw or get a refund.</p>"),
     ("Your photos and videos", "<p>Your files stay yours. You are responsible for having the right to copy and change the files you compress.</p>"),
     ("Check before you delete", "<p>Compression removes some detail and can’t be undone on the copy. Suggestions for similar photos can be wrong. Look at the result before you delete an original, and keep a backup of files that matter to you.</p><p>Deleted items go to Recently Deleted in the Photos app. Once they are removed from there, Cleaner Duo can’t bring them back.</p>"),
     ("Sizes are estimates", "<p>Sizes shown before compressing are estimates. The actual saving depends on each file.</p>"),
