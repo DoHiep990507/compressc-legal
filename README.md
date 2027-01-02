@@ -1,6 +1,6 @@
-# CompressC help and legal
+# Cleaner Duo help and legal
 
-FAQ, Privacy Policy, Terms of Use and open-source licenses for the CompressC iOS app, hosted with GitHub Pages.
+FAQ, Privacy Policy, Terms of Use and open-source licenses for the Cleaner Duo iOS app (project name: CompressC), hosted with GitHub Pages.
 
 - https://dohiep990507.github.io/compressc-legal/
 - https://dohiep990507.github.io/compressc-legal/faq.html
